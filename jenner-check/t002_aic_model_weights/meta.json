@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_aic_model_weights",
+  "source_file": "change point annotated.sas",
+  "source_blob_sha": "eb41f93ce48dbe5018dfa73c497424d31d231c34",
+  "source_commit": "cc787aa7aaba6532a318a62bff407db312162c1d",
+  "tier": "mock_input",
+  "notes": "Author's AIC_WEIGHTS macro logic (lines 141-206): per-knot AIC scores -> delta-AIC -> exp(-0.5*delta) relative likelihood -> normalise to Akaike weights summing to 1, via PROC MEANS (min, sum) + MERGE on the author's dataset names (modelfit_CP/aic1/aic2/aicw/minaic/wdenominator). The per-knot AIC table is supplied inline as a sample (substitution for the change-point search output); the weighting algorithm is the author's. Selects cp=73 (vaccine intro) as best-supported."
+}

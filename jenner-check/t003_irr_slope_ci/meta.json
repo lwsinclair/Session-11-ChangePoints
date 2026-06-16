@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_irr_slope_ci",
+  "source_file": "change point annotated.sas",
+  "source_blob_sha": "eb41f93ce48dbe5018dfa73c497424d31d231c34",
+  "source_commit": "cc787aa7aaba6532a318a62bff407db312162c1d",
+  "tier": "mock_input",
+  "notes": "Author's averaged-slope + 95% CI / IRR arithmetic (lines 258-295): weighted-average spline slope, pooled variance combining within-model variance and between-model spread, and exp() back-transform to an incidence rate ratio per year with confidence intervals. Uses the author's variable names (beta_spl_adj, ave_var_piece, IRR_*, ave_slope_LCL/UCL) and weighted PROC MEANS + MERGE. The per-knot weighted-estimate table is supplied inline as a sample."
+}

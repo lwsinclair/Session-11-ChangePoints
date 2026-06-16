@@ -1,0 +1,46 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref Brazil_acp.csv (/tmp/work/Brazil_acp.csv)
+NOTE: DATA _null_ completed. Output written to fileref Brazil_acp.csv (/tmp/work/Brazil_acp.csv)
+NOTE: PROC IMPORT datafile=Brazil_acp.csv out=WORK.trend1
+
+NOTE: Imported 100 rows from Brazil_acp.csv.
+NOTE: DATA trend1
+
+
+NOTE: Read 100 rows from trend1.
+NOTE: Wrote trend1 (100 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=trend1
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 100 rows from trend1.
+NOTE: Wrote trend1 (100 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA trend2
+
+
+NOTE: Read 100 rows from trend1.
+NOTE: Wrote trend2 (100 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ds1
+
+
+NOTE: Read 100 rows from trend2.
+NOTE: Wrote ds1 (100 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=ds1
+
+NOTE: PROC PRINT completed: 8 observations printed, 10 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

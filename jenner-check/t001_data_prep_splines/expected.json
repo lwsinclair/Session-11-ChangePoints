@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-16T19:20:15.302870+00:00",
+  "_captured_run_id": "r_019ed1dfe85173e2b5d25a75f6555711",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Imported 100 rows from Brazil_acp.csv.",
+    "NOTE: Wrote trend2 (100 rows, 7 columns).",
+    "NOTE: Wrote ds1 (100 rows, 17 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_data_prep_splines",
+  "source_file": "change point annotated.sas",
+  "source_blob_sha": "eb41f93ce48dbe5018dfa73c497424d31d231c34",
+  "source_commit": "cc787aa7aaba6532a318a62bff407db312162c1d",
+  "tier": "real_data",
+  "notes": "Author's data-prep + linear-spline construction (lines 38-76). PROC IMPORT of the bundled Brazil_acp.csv sample, INTCK monthly index from 01Jan2004, log-offset, period flags, and four linear splines (knots at months 48/60/72/84). The imported ISO date is converted to a SAS date with INPUT(...,yymmdd10.). PROC PRINT + PROC MEANS summarise the result."
+}
